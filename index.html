@@ -16,11 +16,12 @@ p{color:#c4bec9;margin:8px 0 30px;font-size:15px}
 nav{display:grid;gap:12px}
 a{border:1px solid #ffffff19;border-radius:18px;background:#25242d;color:inherit;text-decoration:none;padding:15px 20px;display:flex;align-items:center;text-align:left;gap:16px;transition:background .18s,border-color .18s}
 a[href]:is(:hover,:focus-visible){background:#302d37;border-color:#ffda8b}
-a svg{width:38px;height:38px}
+a svg{width:38px;height:38px;flex-shrink:0}
 b{font-size:17px;font-weight:650}small{display:block;font-weight:400;color:#bbb6c7;margin-top:3px}
 a[href]:after{content:"↗";margin-left:auto;font-size:22px;color:#ffda8b}
 [aria-disabled]{opacity:.66}
-@media(max-height:700px){main{padding:16px 0}p{margin-bottom:18px}}
+@media(max-height:790px){main{padding:16px 0}p{margin-bottom:18px}a{padding:10px 16px}nav{gap:9px}}
+@media(max-width:380px){a{gap:10px;padding-inline:12px}small{font-size:13px}}
 </style>
 <main>
 <header>
@@ -38,6 +39,16 @@ a[href]:after{content:"↗";margin-left:auto;font-size:22px;color:#ffda8b}
 <a href="https://t.me/xonesxs">
 <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#299edc"/><path fill="white" d="M7 19 30 10q2-.7 1.6 2l-3.5 18q-.4 2-2.7.7l-8-6q-1-.9.4-2.1l9-8q.6-.8-.5-.3L14 22.4l-7-2q-1.6-.7 0-1.4"/></svg>
 <b>Telegram<small>Adventures of a Novice Editor</small></b></a>
+<a href="https://www.instagram.com/xonesxs/">
+<svg viewBox="0 0 40 40" aria-hidden="true">
+<defs><radialGradient id="ig" cx="22%" cy="100%" r="110%"><stop stop-color="#ffdc61"/><stop offset=".32" stop-color="#ff6936"/><stop offset=".65" stop-color="#e62079"/><stop offset="1" stop-color="#7442db"/></radialGradient></defs>
+<rect width="40" height="40" rx="12" fill="url(#ig)"/>
+<g fill="none" stroke="white" stroke-width="2.4"><rect x="7.5" y="7.5" width="25" height="25" rx="7.5"/><circle cx="20" cy="20" r="6"/></g><circle cx="27.5" cy="12.5" r="1.6" fill="white"/>
+</svg>
+<b>Instagram<small>@xonesxs</small></b></a>
+<a href="https://www.youtube.com/channel/UCV746lHOC6YtOyvUBUmnkJg">
+<svg viewBox="0 0 40 40" aria-hidden="true"><rect y="6" width="40" height="28" rx="8" fill="#ff0033"/><path fill="white" d="M16 13.5v13L27 20Z"/></svg>
+<b>YouTube<small>@xonesxs</small></b></a>
 </nav>
 </main>
 </html>
